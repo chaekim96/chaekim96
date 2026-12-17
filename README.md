@@ -1,7 +1,5 @@
 # Hi, I'm Chae
 
-I build tools that make invisible things visible: your brand in AI answers, where your time goes, how much context you have left.
-
 Berkeley Haas MBA '27. Ex-EY AI & Data consultant. Co-founder of Lucent, which tracks how brands show up across AI assistants.
 
 [Portfolio](https://chaekim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/chaekim) · [chaewoonkim@berkeley.edu](mailto:chaewoonkim@berkeley.edu)
