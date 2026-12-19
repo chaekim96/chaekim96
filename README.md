@@ -20,7 +20,7 @@ Each build has its own mark. Tap one to open the repo.
     <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/parallel-prospect-brief"><img src="assets/marks/parallel-prospect-brief.svg" width="64" height="64" alt="Parallel Prospect Brief mark"></a><br><sub><a href="https://github.com/chaekim96/parallel-prospect-brief">Parallel Prospect Brief</a></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/VoicePrompter"><img src="assets/marks/voiceprompter.svg" width="64" height="64" alt="VoicePrompter mark"></a><br><sub><a href="https://github.com/chaekim96/VoicePrompter">VoicePrompter</a></sub></td>
+    <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/voiceprompter"><img src="assets/marks/voiceprompter.svg" width="64" height="64" alt="VoicePrompter mark"></a><br><sub><a href="https://github.com/chaekim96/voiceprompter">VoicePrompter</a></sub></td>
   </tr>
 </table>
 
@@ -67,29 +67,29 @@ Tools for everyday work that show what's usually hidden.
 - **[Tally](https://github.com/chaekim96/tally)** · A note-taker where every line gets a Claude time estimate in a ledger column, so a to-do list becomes an honest picture of your day. [Live](https://tally-lake-seven.vercel.app)
 - **Timely** · The first take on Tally, built in Google AI Studio: Gemini sizes and sorts every line of a note. Not deployed yet. (Private repo; [case study](https://chaekim.vercel.app/projects/timely))
 - **[Networking Tracker](https://github.com/chaekim96/networking-tracker)** · A private contact tracker. Postgres Row Level Security keeps each user's data their own. [Live](https://networking-tracker-five-sage.vercel.app)
-- **[VoicePrompter](https://github.com/chaekim96/VoicePrompter)** · A macOS teleprompter that follows your voice and stays hidden from screen sharing.
+- **[VoicePrompter](https://github.com/chaekim96/voiceprompter)** · A macOS teleprompter that follows your voice and hides from screenshots and modern screen capture.
 - **[Color Palette Generator](https://github.com/chaekim96/ColorPaletteGenerator)** · Palettes and font pairings for founders with no design background. [Live](https://color-palette-generator-three-sand.vercel.app)
 
 ## Seeing inside Claude Code
 
 Extensions I built for my own setup.
 
-- **[Token-Fuel](https://github.com/chaekim96/token-fuel)** · A context fuel gauge. A floating pill on the Claude window plus a CLI status line, so I see how much context is left.
-- **[task-progress](https://github.com/chaekim96/task-progress)** · A calm progress band above the prompt that follows Claude's own task checklist, with time left, a stuck warning, a context bar and a checklist pane with run history. Published as a plugin: `/plugin install task-progress --marketplace chaekim96/task-progress`. ([case study](https://chaekim-portfolio.vercel.app/projects/task-progress))
-- **[SmartModel](https://github.com/chaekim96/smartmodel)** · A router hook that scores how hard a prompt is and recommends Haiku, Sonnet, Opus or Fable. Runs in ask, auto or block mode.
-- **Code Improver** · A custom subagent that scans files and suggests readability, performance and best-practice fixes. ([case study](https://chaekim-portfolio.vercel.app/projects/code-improver))
+- **[Token-Fuel](https://github.com/chaekim96/token-fuel)** · A context fuel gauge. A menu-bar app and floating window that show how much context is left in Claude Code and Codex.
+- **[task-progress](https://github.com/chaekim96/task-progress)** · A calm progress band above the prompt that follows Claude's own task checklist, with time left, a stuck warning, a context bar and a checklist pane with run history. Published as a plugin: `/plugin install task-progress --marketplace chaekim96/task-progress`. ([case study](https://chaekim.vercel.app/projects/task-progress))
+- **[SmartModel](https://github.com/chaekim96/smartmodel)** · A router hook that scores how hard a prompt is and recommends Haiku, Sonnet, Opus or Fable. Runs in smart, ask, auto or block mode.
+- **Code Improver** · A custom subagent that scans files and suggests readability, performance and best-practice fixes. ([case study](https://chaekim.vercel.app/projects/code-improver))
 
 ## AI that checks its own work
 
-- **[Spotify Review Triage](https://github.com/chaekim96/spotify-review-triage)** · A multi-agent LLM pipeline that labels 100,000 Spotify app reviews for $4.36, checks its own work, and recommends where next quarter's product effort should go. [Live](https://spotify-review-triage.vercel.app)
-- **Review Labeler** · In progress: can a small fine-tuned model label app reviews as well as a big prompted one, for a fraction of the cost? So far, a rewritten label guide, a labeling sheet, and a scorer that reproduces my Spotify results exactly. (Private repo; [case study](https://chaekim-portfolio.vercel.app/projects/review-labeler))
+- **[Spotify Review Triage](https://github.com/chaekim96/spotify-review-triage)** · A multi-agent LLM pipeline that labels 99,936 Spotify app reviews for $4.36, checks its own work, and recommends where next quarter's product effort should go. [Live](https://spotify-review-triage.vercel.app)
+- **Review Labeler** · In progress: can a small fine-tuned model label app reviews as well as a big prompted one, for a fraction of the cost? So far, a rewritten label guide, a labeling sheet, and a scorer that reproduces my Spotify results exactly. (Private repo; [case study](https://chaekim.vercel.app/projects/review-labeler))
 - **[Personal Wiki](https://github.com/chaekim96/personal-wiki)** · Ask my own notes questions, offline. Local Gemma via Ollama + RAG.
 - **[Pac-Man DQN](https://github.com/chaekim96/pacman-dqn)** · A DQN agent that learned Ms. Pac-Man. Mean eval score 492 → 680.
 - **[Custom LLM](https://github.com/chaekim96/custom-llm)** · A tiny nanoGPT language model trained on CPU, with my own teaching corpus.
 
 ## Just for fun
 
-- **TypeRace** · A live typing race for classmates. Share a four-letter code, type the same short story, first to finish wins. [Live](https://typerace.typerace.workers.dev) · [Case study](https://chaekim-portfolio.vercel.app/projects/typerace)
+- **TypeRace** · A live typing race for classmates. Share a four-letter code, type the same short story, first to finish wins. [Live](https://typerace.typerace.workers.dev) · [Case study](https://chaekim.vercel.app/projects/typerace)
 
 ## Design and process
 
