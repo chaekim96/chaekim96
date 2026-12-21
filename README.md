@@ -20,7 +20,7 @@ Each build has its own mark. Tap one to open the repo.
     <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/parallel-prospect-brief"><img src="assets/marks/parallel-prospect-brief.svg" width="64" height="64" alt="Parallel Prospect Brief mark"></a><br><sub><a href="https://github.com/chaekim96/parallel-prospect-brief">Parallel Prospect Brief</a></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/voiceprompter"><img src="assets/marks/voiceprompter.svg" width="64" height="64" alt="VoicePrompter mark"></a><br><sub><a href="https://github.com/chaekim96/voiceprompter">VoicePrompter</a></sub></td>
+    <td align="center" valign="top" width="130"><a href="https://github.com/chaekim96/VoicePrompter"><img src="assets/marks/voiceprompter.svg" width="64" height="64" alt="VoicePrompter mark"></a><br><sub><a href="https://github.com/chaekim96/VoicePrompter">VoicePrompter</a></sub></td>
   </tr>
 </table>
 
@@ -67,7 +67,7 @@ Tools for everyday work that show what's usually hidden.
 - **[Tally](https://github.com/chaekim96/tally)** · A note-taker where every line gets a Claude time estimate in a ledger column, so a to-do list becomes an honest picture of your day. [Live](https://tally-lake-seven.vercel.app)
 - **Timely** · The first take on Tally, built in Google AI Studio: Gemini sizes and sorts every line of a note. Not deployed yet. (Private repo; [case study](https://chaekim.vercel.app/projects/timely))
 - **[Networking Tracker](https://github.com/chaekim96/networking-tracker)** · A private contact tracker. Postgres Row Level Security keeps each user's data their own. [Live](https://networking-tracker-five-sage.vercel.app)
-- **[VoicePrompter](https://github.com/chaekim96/voiceprompter)** · A macOS teleprompter that follows your voice and hides from screenshots and modern screen capture.
+- **[VoicePrompter](https://github.com/chaekim96/VoicePrompter)** · A macOS teleprompter that follows your voice and hides from screenshots and modern screen capture.
 - **[Color Palette Generator](https://github.com/chaekim96/ColorPaletteGenerator)** · Palettes and font pairings for founders with no design background. [Live](https://color-palette-generator-three-sand.vercel.app)
 
 ## Seeing inside Claude Code
